@@ -24,7 +24,7 @@
   "dependencies": {
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "4.13.1",
-    "@nuxtjs/sitemap": "^9.2.1",
+    "@nuxtjs/sitemap": "^9.3.0",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
