@@ -30,7 +30,7 @@
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/lucide": "^1.2.165",
     "@iconify-json/simple-icons": "^1.2.105",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/test-utils": "^4.4.0",
