@@ -22,7 +22,7 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/ui": "4.13.3",
     "@nuxtjs/sitemap": "^9.4.1",
     "nuxt": "^4.7.1",
